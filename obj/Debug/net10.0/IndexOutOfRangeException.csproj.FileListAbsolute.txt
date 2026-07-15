@@ -1,0 +1,14 @@
+C:\Users\hopbq\Documents\IndexOutOfRangeException\bin\Debug\net10.0\IndexOutOfRangeException.exe
+C:\Users\hopbq\Documents\IndexOutOfRangeException\bin\Debug\net10.0\IndexOutOfRangeException.deps.json
+C:\Users\hopbq\Documents\IndexOutOfRangeException\bin\Debug\net10.0\IndexOutOfRangeException.runtimeconfig.json
+C:\Users\hopbq\Documents\IndexOutOfRangeException\bin\Debug\net10.0\IndexOutOfRangeException.dll
+C:\Users\hopbq\Documents\IndexOutOfRangeException\bin\Debug\net10.0\IndexOutOfRangeException.pdb
+C:\Users\hopbq\Documents\IndexOutOfRangeException\obj\Debug\net10.0\IndexOutOfRangeException.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\hopbq\Documents\IndexOutOfRangeException\obj\Debug\net10.0\IndexOutOfRangeException.AssemblyInfoInputs.cache
+C:\Users\hopbq\Documents\IndexOutOfRangeException\obj\Debug\net10.0\IndexOutOfRangeException.AssemblyInfo.cs
+C:\Users\hopbq\Documents\IndexOutOfRangeException\obj\Debug\net10.0\IndexOutOfRangeException.csproj.CoreCompileInputs.cache
+C:\Users\hopbq\Documents\IndexOutOfRangeException\obj\Debug\net10.0\IndexOutOfRangeException.dll
+C:\Users\hopbq\Documents\IndexOutOfRangeException\obj\Debug\net10.0\refint\IndexOutOfRangeException.dll
+C:\Users\hopbq\Documents\IndexOutOfRangeException\obj\Debug\net10.0\IndexOutOfRangeException.pdb
+C:\Users\hopbq\Documents\IndexOutOfRangeException\obj\Debug\net10.0\IndexOutOfRangeException.genruntimeconfig.cache
+C:\Users\hopbq\Documents\IndexOutOfRangeException\obj\Debug\net10.0\ref\IndexOutOfRangeException.dll
